@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Agregar Producto - SkitCream</title>
+</head>
+<body>
+    <h1>Agregar nuevo producto</h1>
+
+    <form action="ProductoServlet" method="post">
+        <label for="nombre">Nombre:</label><br>
+        <input type="text" id="nombre" name="nombre" required><br><br>
+
+        <label for="categoria">Categoría:</label><br>
+        <input type="text" id="categoria" name="categoria" required><br><br>
+
+        <label for="precio">Precio:</label><br>
+        <input type="number" id="precio" name="precio" step="0.01" required><br><br>
+
+        <label for="descripcion">Descripción:</label><br>
+        <textarea id="descripcion" name="descripcion"></textarea><br><br>
+
+        <button type="submit">Guardar producto</button>
+    </form>
+
+    <hr>
+
+    <h2>Buscar producto por nombre</h2>
+    <form action="ProductoServlet" method="get">
+        <input type="text" name="nombre" placeholder="Escribe un nombre...">
+        <button type="submit">Buscar</button>
+    </form>
+
+</body>
+</html>
